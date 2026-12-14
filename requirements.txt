@@ -1,0 +1,40 @@
+# Jupyter & Interactive Notebook Environment
+jupyterlab
+notebook
+ipykernel
+ipywidgets
+
+# Deep Learning Frameworks & Vision/NLP Libraries
+torch
+torchvision
+torchaudio
+keras
+tensorflow
+transformers
+datasets
+timm
+
+# Hyperparameter Optimization
+optuna
+
+# Data Science & Numerical Computing
+numpy
+pandas
+scipy
+scikit-learn
+
+# Visualization & Plotting
+matplotlib
+seaborn
+plotly
+graphviz
+torchviz
+
+# Utilities, Document Parsing & Networking
+Pillow
+tqdm
+requests
+gdown
+python-docx
+openpyxl
+reportlab
